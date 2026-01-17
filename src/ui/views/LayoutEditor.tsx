@@ -474,6 +474,21 @@ function AddComponentButton({
                     <MenuItem
                         className={`${tooltipClasses.contextMenuItem} ${tooltipClasses.tooltip}`}
                         onClick={() =>
+                            addComponent(LiveSplit.ResetChanceComponent)
+                        }
+                    >
+                        Reset Chance
+                        <span className={tooltipClasses.tooltipText}>
+                            Shows how likely it is for the active run to beat
+                            the personal best. If there is no active run, it
+                            shows the general chance of beating the personal
+                            best. During a run, it actively changes based on how
+                            well the run is going.
+                        </span>
+                    </MenuItem>
+                    <MenuItem
+                        className={`${tooltipClasses.contextMenuItem} ${tooltipClasses.tooltip}`}
+                        onClick={() =>
                             addComponent(LiveSplit.SegmentTimeComponent)
                         }
                     >
